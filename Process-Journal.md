@@ -6,6 +6,10 @@ I have decided to make a map that promotes verticality and close quarters fighti
 
 <h2>2020-10-9-2020 9:44 PM
 
-![thumbnail](https://github.com/ethanmogreg/quakemap/wiki/2D-Top-Down-Map)
+![](https://github.com/ethanmogreg/quakemap/blob/main/Map/thumbnail.png)
 
+[2D Top Down Map's](https://github.com/ethanmogreg/quakemap/wiki/2D-Top-Down-Map)
 
+I have finished the different floor maps and I'm pretty happy with how they turned out! Hopefully it is easy for other people to follow and understand how it works. Personally, I think the floors flow together quite well with the stairs as well as the area where players can fall down, all the way from floor A to floor C. Floor B is the "main floor" with the spawn location for both teams. The spawn location has three exits, meaning if players want to retreat for ammo or health, they have lots of different places to escape to afterwards. The spawn locations lead to a middle section with platforms, that players can use to hop around from place to place. They also may accidentally fall off into Floor C's water. There is plenty of cover for the map's focal point, and also many different paths towards the focal point. 
+
+Floor C can be accessed in two ways: from either teams spawn area or from the middle section if player's fall down. It is full of water so player's might move a little more sluggishly. It leads from one spawn area directly to the next, if players want to go into the enemy's spawn area from below. I might add more exits later on as I develop the map. Floor A can be accessed from the spawn area and also near the middle section. It has section where players need to hop on platforms over lava, so they best be careful! The lava seems a little to me, as I wonder where the lava is even coming from, but the map is also a temple so if anyone's seen _Indiana Jones: and the Temple of Doom,_ it might make slightly more sense. I'm not sure entirely on which floor is the most advantageous, but if I had to guess it is probably going to be the top floor as they can easily see everyone on Floor C and B.
