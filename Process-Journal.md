@@ -1,5 +1,11 @@
 A journal of process.
 
+<h1>2020-10-15-2020 8:42 AM
+
+Here is the video walkthrough of "Final Devastation."
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=_TAY-U9eACg)](https://www.youtube.com/watch?v=mhIs8r8Q2YA&feature=youtu.be&ab_channel=Ethanmogreg)
+
+
 <h1>2020-10-15-2020 8:33 AM
 
 I may or may not have just stayed up all night working on my project for 10ish hours but that's my fault for putting it off until now. I will also blame my other classes since I was busy with them too. Although procrastination for me is the greatest way to create willpower and actually finish something. A problem I encountered was I had to re-do my walkthrough recording probably over ten times because I found errors each time. I spent a lot of time making the map and didn't actually have that much time to play on it. I am fairly happy that my map stayed true to the 2D top down maps I made and pretty much came out exactly as I envisioned, albeit a bit uglier thanks to greyboxing (maybe I was just bad at choosing colors). I will say I didn't envision it would take me so long to complete it as I was guessing four hours at most. I was very wrong. 
