@@ -3,7 +3,7 @@ A journal of process.
 <h1>2020-10-15-2020 8:42 AM
 
 Here is the video walkthrough of "Final Devastation."
- [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=_TAY-U9eACg)](https://www.youtube.com/watch?v=mhIs8r8Q2YA&feature=youtu.be&ab_channel=Ethanmogreg)
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=mhIs8r8Q2YA)](https://youtu.be/mhIs8r8Q2YA)
 
 
 <h1>2020-10-15-2020 8:33 AM
