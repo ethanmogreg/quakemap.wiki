@@ -1,5 +1,9 @@
 A journal of process.
 
+<h1>2020-10-15-2020 8:33 AM
+
+I may or may not have just stayed up all night working on my project for 10ish hours but that's my fault for putting it off until now. I will also blame my other classes since I was busy with them too. Although procrastination for me is the greatest way to create willpower and actually finish something. A problem I encountered was I had to re-do my walkthrough recording probably over ten times because I found errors each time. I spent a lot of time making the map and didn't actually have that much time to play on it. I am fairly happy that my map stayed true to the 2D top down maps I made and pretty much came out exactly as I envisioned, albeit a bit uglier thanks to greyboxing (maybe I was just bad at choosing colors). I will say I didn't envision it would take me so long to complete it as I was guessing four hours at most. I was very wrong. 
+
 <h1>2020-10-9-2020 6:16 PM
 
 I have decided to make a map that promotes verticality and close quarters fighting. I can vision it very clearly in my head, so it will be very fun to actually bring the map to life through 2D top down maps and eventually in Trenchbroom. Hopefully it comes out how I envisioned! If there's two maps that have inspired me in particular, it would be "Double Cross" from _Team Fortress 2_ as well as "Castle of the Damned" from _Quake._ The names of those maps are quite good, whereas mine (Final Devastation) is not very creative and is basically just a reference to "Final Destination" from the _Super Smash Bros._ series. If I can think of a better name, I will probably rename it ASAP. Because the map will have three floors (which I'm not sure is too much or not), I will be making three separate maps for each floor. 
