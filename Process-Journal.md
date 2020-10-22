@@ -3,6 +3,8 @@ A journal of process.
 <h1>2020-10-22-2020 7:23 PM
 
 ![](https://github.com/ethanmogreg/quakemap/blob/main/Map/Final_Devastation%20Feedback.png)
+
+
 The main playtest feedback was that the map was too big and there was far too much open space. Players found there weren't enough spawn locations or weapons, the feedback showed that players found it somewhat difficult to find new weapons or ammo (1 star being extremely easy, 10 being extremely difficult). Because of all these factors, there was a low kill count, since not only was it difficult to find weapons, they weren't powerful and it took a while to get from place to place to find another player. 
 
 
