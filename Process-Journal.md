@@ -1,8 +1,9 @@
 A journal of process.
 
 <h1>2020-10-22-2020 12:04 AM
-![](https://github.com/ethanmogreg/quakemap/blob/main/Map/Final_Devastation%20Before_2.png)
-![](https://github.com/ethanmogreg/quakemap/blob/main/Map/Final_Devastation%20After2png)
+![](https://github.com/ethanmogreg/quakemap/blob/main/Map/Before_2.png)
+
+![](https://github.com/ethanmogreg/quakemap/blob/main/Map/After2.png)
 
 Image one shows how many deathmatch spawn locations there are before, and image two shows how many after adjusting due to player feedback. Each green square represents one deathmatch spawn location, so before there were only six and now there are many more. It makes sense to have way more spawn locations on a map so large, especially when before they were only really on one side of the map and not near the middle. It also made it predictable where people would spawn due to having few spawn locations, so spawn killing is avoided this way. It also makes it less likely that telefrags will occur. While spawn killing wasn't an issue players mentioned, lack of spawn locations was. 
 
