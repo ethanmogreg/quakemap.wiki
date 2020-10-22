@@ -1,6 +1,7 @@
 A journal of process.
 
 <h1>2020-10-22-2020 12:04 AM
+
 ![](https://github.com/ethanmogreg/quakemap/blob/main/Map/Before_2.png)
 
 ![](https://github.com/ethanmogreg/quakemap/blob/main/Map/After2.png)
