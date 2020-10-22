@@ -1,5 +1,14 @@
 A journal of process.
 
+<h1>2020-10-22-2020 1:14 AM
+
+![](https://github.com/ethanmogreg/quakemap/blob/main/Map/Before.png)
+
+![](https://github.com/ethanmogreg/quakemap/blob/main/Map/After.png)
+
+This is not only a change made due to player feedback, but also adds architectural and sculptural details to my map. It didn't make sense for there to be floors with no pillars whatsoever to support them, so adding pillars makes the map architecture make more sense. The pillars also act as a way of cover, and reduces the bland, open space the map previously had. Some of the pillars do not go all the way up, which I added to give the map some imperfections so it doesn't appear completely perfect / symmetrical. It's supposed to be an old temple, so it would make sense if some of the pillars have collapsed over time.
+
+
 <h1>2020-10-22-2020 12:04 AM
 
 ![](https://github.com/ethanmogreg/quakemap/blob/main/Map/Before_2.png)
@@ -7,6 +16,7 @@ A journal of process.
 ![](https://github.com/ethanmogreg/quakemap/blob/main/Map/After2.png)
 
 Image one shows how many deathmatch spawn locations there are before, and image two shows how many after adjusting due to player feedback. Each green square represents one deathmatch spawn location, so before there were only six and now there are many more. It makes sense to have way more spawn locations on a map so large, especially when before they were only really on one side of the map and not near the middle. It also made it predictable where people would spawn due to having few spawn locations, so spawn killing is avoided this way. It also makes it less likely that telefrags will occur. While spawn killing wasn't an issue players mentioned, lack of spawn locations was. 
+
 
 <h1>2020-10-21-2020 7:23 PM
 
