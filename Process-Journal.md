@@ -9,6 +9,7 @@ A journal of process.
 This is not only a change made due to player feedback, but also adds architectural and sculptural details to my map. It didn't make sense for there to be floors with no pillars whatsoever to support them, so adding pillars makes the map architecture make more sense. The pillars also act as a way of cover, and reduces the bland, open space the map previously had. Some of the pillars do not go all the way up, which I added to give the map some imperfections so it doesn't appear completely perfect / symmetrical. It's supposed to be an old temple, so it would make sense if some of the pillars have collapsed over time.
 
 
+
 <h1>2020-10-22-2020 12:04 AM
 
 ![](https://github.com/ethanmogreg/quakemap/blob/main/Map/Before_2.png)
