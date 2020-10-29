@@ -1,5 +1,9 @@
 A journal of process.
 
+<h1>2020-10-28-2020 10:25PM
+
+I was not able to get play-testers this week, unfortunately. Class time ran out and for whatever reason, the only map that loaded was my first version without the changes, even though I compiled the new map and deleted the old map's .bsp file. If we playtested my old map, I am sure I would have gotten the same feedback which is that the map is too big/empty/not enough pick-ups. I would have definitely liked to test out my second version of the level but I am just going to have to work on finalizing my map with texturing and lighting.
+
 <h1>2020-10-22-2020 1:14 AM
 
 ![](https://github.com/ethanmogreg/quakemap/blob/main/Map/Before.png)
