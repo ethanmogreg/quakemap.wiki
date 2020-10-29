@@ -3,7 +3,7 @@ A journal of process.
 <h1>2020-10-29-2020 10:45AM
 
 A video walkthrough of the finalized version of my map "Final Devastation."
- [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=h3_IQ-nOzBU&ab&ab_channel=Ethanmogreg)](https://youtu.be/hh3_IQ-nOzBU&ab&ab_channel=Ethanmogreg)
+For whatever reason, this time around, I was unable to get a thumbnail on github so instead I will be posting just the link: https://youtu.be/h3_IQ-nOzBU
 
 
 <h1>2020-10-29-2020 9:34AM
