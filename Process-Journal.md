@@ -1,5 +1,11 @@
 A journal of process.
 
+<h1>2020-10-29-2020 10:45AM
+
+A video walkthrough of the finalized version of my map "Final Devastation."
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=h3_IQ-nOzBU&ab)](https://youtu.be/h3_IQ-nOzBU&ab)
+
+
 <h1>2020-10-29-2020 9:34AM
 
 ![](https://github.com/ethanmogreg/quakemap/blob/main/Map/sewer.png)
