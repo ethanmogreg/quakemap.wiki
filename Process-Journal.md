@@ -1,5 +1,11 @@
 A journal of process.
 
+<h1>2020-10-29-2020 9:34AM
+
+![](https://github.com/ethanmogreg/quakemap/blob/main/Map/sewer.png)
+
+Here is some texturing/lighting I did on the bottom floor. It is meant to give off an eerie feeling of an old sewer from the 1800s, which is why it is the darkest area of the map though still has some torches to guide the player. The texture chosen reminded me of stone bricks one might find in a city from the 1800s, especially in a sewer. 
+
 <h1>2020-10-28-2020 10:25PM
 
 I was not able to get play-testers this week, unfortunately. Class time ran out and for whatever reason, the only map that loaded was my first version without the changes, even though I compiled the new map and deleted the old map's .bsp file. If we playtested my old map, I am sure I would have gotten the same feedback which is that the map is too big/empty/not enough pick-ups. I would have definitely liked to test out my second version of the level but I am just going to have to work on finalizing my map with texturing and lighting.
