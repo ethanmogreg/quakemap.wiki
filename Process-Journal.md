@@ -4,7 +4,7 @@ A journal of process.
 
 ![](https://github.com/ethanmogreg/quakemap/blob/main/Map/sewer.png)
 
-Here is some texturing/lighting I did on the bottom floor. It is meant to give off an eerie feeling of an old sewer from the 1800s, which is why it is the darkest area of the map though still has some torches to guide the player. The texture chosen reminded me of stone bricks one might find in a city from the 1800s, especially in a sewer. 
+Here is some texturing/lighting I did on the bottom floor. It is meant to give off an eerie feeling of an old sewer from the 1800s, which is why it is the darkest area of the map though still has some torches to guide the player. The texture chosen on the walls reminded me of stone bricks one might find in a city from the 1800s, especially in a sewer. The "water" as you would expect, looks disgusting, as it should.
 
 <h1>2020-10-28-2020 10:25PM
 
